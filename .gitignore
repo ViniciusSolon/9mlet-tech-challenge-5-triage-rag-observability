@@ -1,0 +1,35 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Python e ferramentas de desenvolvimento
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Variáveis de ambiente e arquivos com segredos
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Tracking e artefatos locais do MLflow
+mlruns/
+mlartifacts/
+
+# Índices e bancos vetoriais locais gerados durante o desenvolvimento
+chroma/
+chroma_db/
+vector_store/
+faiss_index/
+
+# Configurações locais/temporárias de editores (configurações compartilhadas ficam versionadas)
+.idea/
+.fleet/
+.vscode/*.local.json
+.cursor/*.local*

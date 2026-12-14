@@ -1,0 +1,25 @@
+# Ambientes virtuais e caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Artefatos de tracking e índices vetoriais locais
+mlruns/
+mlartifacts/
+chroma/
+chroma_db/
+vector_store/
+faiss_index/
+
+# Relatórios HTML gerados e dados brutos potencialmente grandes
+*.html
+data/raw/
+datasets/raw/
+**/*.parquet
+**/*.feather
+**/*.zip

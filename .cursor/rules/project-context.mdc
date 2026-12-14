@@ -1,0 +1,23 @@
+---
+description: Contexto, etapas, responsabilidades e convenções do projeto Datathon
+alwaysApply: true
+---
+
+# Contexto do projeto
+
+Este repositório implementa uma Plataforma Inteligente de Suporte Híbrido para o Datathon final da Pós-Tech em Machine Learning Engineering da FIAP. O escopo cobre as Fases 1 a 5: triagem de chamados, API, tracking, RAG, Guardrails, validação, Data Drift, Docker, arquitetura de nuvem e governança LGPD.
+
+# Etapas e responsabilidades
+
+- **Etapa 1 — Eduardo:** triagem de tickets com modelo clássico, API REST em FastAPI e tracking local no MLflow.
+- **Etapa 2 — Vitor:** endpoint `/chat`, leitura e chunking de manuais PDF, busca vetorial e respostas RAG protegidas por Guardrails.
+- **Etapa 3 — Vitor:** simulação e relatório de Data Drift com Evidently AI e validação de entrada com Pydantic ou Pandera.
+- **Etapa 4 — Fernando:** Docker, documentação de arquitetura Cloud e proteção de dados segundo a LGPD.
+- **Vídeo STAR — Vinicius:** apresentação de 5 minutos da API local, do painel do MLflow e do relatório de Drift.
+
+# Diretrizes para alterações
+
+- Preserve a divisão em etapas e mantenha responsabilidades, documentação e implementação coerentes com o escopo acima.
+- Escreva código modular, com responsabilidades claras e componentes reutilizáveis quando apropriado.
+- Mantenha consistência com as convenções de idioma já usadas nos arquivos próximos: documentação em português; nomes de bibliotecas, APIs e termos técnicos em sua forma usual; identificadores de código seguindo o padrão existente.
+- Não apresente componentes planejados como se já estivessem implementados. Confira o código e a documentação antes de descrever o comportamento do sistema.
