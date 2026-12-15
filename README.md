@@ -140,14 +140,11 @@ source .venv/bin/activate
 
 ### 3. Instalar dependências
 
-Com o ambiente virtual ativado, atualize o instalador e instale as dependências declaradas no manifesto do projeto:
+Com o ambiente virtual ativado, instale as dependências declaradas no manifesto do projeto:
 
 ```bash
-python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
-
-**Nota:** `requirements.txt` ainda não está presente neste repositório. O comando de instalação ficará disponível quando o manifesto de dependências da Etapa 4 for incluído; não há uma lista de pacotes validada neste momento.
 
 ### 4. Abrir no editor
 
@@ -162,6 +159,59 @@ cursor .
 ```
 
 O VS Code recomenda as extensões Python, Pylance, Ruff e Docker definidas em `.vscode/extensions.json`. O interpretador configurado é `.venv/bin/python`; no Windows, selecione `.venv/Scripts/python.exe` como interpretador Python.
+
+## Etapa 1 — Treinamento, MLflow e API
+
+Na raiz do projeto, treine e registre os classificadores:
+
+```bash
+python -m src.triage.train
+```
+
+### Dataset e preparação
+
+- **Nome:** `Tobi-Bueck/customer-support-tickets`.
+- **Página pública:** [Hugging Face — Tobi-Bueck/customer-support-tickets](https://huggingface.co/datasets/Tobi-Bueck/customer-support-tickets).
+- **Arquivo carregado:** `aa_dataset-tickets-multi-lang-5-2-50-version.csv` ([download direto](https://huggingface.co/datasets/Tobi-Bueck/customer-support-tickets/resolve/main/aa_dataset-tickets-multi-lang-5-2-50-version.csv)).
+- O carregador lê até 20.000 registros e usa `queue` como categoria, `subject` como título e `body` como descrição. Limpa nulos, duplicados e ruídos de texto, padroniza as classes e remove classes com menos de cinco exemplos.
+- O conjunto é dividido com `train_test_split`, estratificação por categoria, 20% para validação e `random_state=42`.
+- Se o dataset público estiver indisponível, `src/triage/data.py` gera um conjunto determinístico offline. Os testes usam essa fixture e não precisam baixar o dataset.
+
+O treino compara TF-IDF + Regressão Logística e TF-IDF + Naive Bayes Multinomial, seleciona pelo maior F1 ponderado e salva o pipeline, metadados, métricas e dados de referência. A referência `data/reference_tickets.csv` contém apenas características estruturadas (comprimentos, contagem de palavras e categoria), não o texto original dos tickets. Os principais artefatos ficam em `models/triage_model.joblib`, `models/model_metadata.json` e `models/experiments/`.
+
+Abra o painel local do MLflow em outro terminal:
+
+```bash
+mlflow ui --backend-store-uri ./mlruns --host 127.0.0.1 --port 5000
+```
+
+Suba a API após o treinamento:
+
+```bash
+uvicorn src.api.main:app --reload
+```
+
+Acesse `http://127.0.0.1:8000/docs` para testar `/health` e `POST /predict`. O corpo de predição contém `ticket_id`, `titulo` e `descricao`; título e descrição juntos não podem ultrapassar 1000 caracteres. Tickets classificados como suporte técnico retornam `acionar_rag: true`, contrato que permite a integração com o endpoint `/chat` da Etapa 2.
+
+### Testes automatizados
+
+Execute os testes na raiz do repositório, com o ambiente virtual ativado e as dependências instaladas:
+
+```bash
+python -m pytest
+```
+
+Para executar cada arquivo separadamente:
+
+```bash
+python -m pytest tests/test_triage_pipeline.py -v
+python -m pytest tests/test_api_triage.py -v
+```
+
+- [`tests/test_triage_pipeline.py`](tests/test_triage_pipeline.py) valida limpeza, remoção de duplicados/nulos, fallback offline determinístico, split/treinamento, seleção por F1, artefatos e métricas/tags registrados no MLflow.
+- [`tests/test_api_triage.py`](tests/test_api_triage.py) treina um modelo temporário e testa `/health`, `/predict`, confiança, encaminhamento ao RAG, limite de 1000 caracteres, entradas inválidas (`422`) e ausência de modelo (`503`). Também verifica que o Swagger em `/docs` está disponível.
+
+Os testes usam dados de fixture e armazenam o modelo e o MLflow em diretórios temporários; portanto, não sobrescrevem os artefatos do treino normal nem dependem de acesso à internet.
 
 ### 5. Fazer commit e push para `main`
 

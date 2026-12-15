@@ -1,0 +1,69 @@
+{
+  "Billing and Payments": {
+    "precision": 0.8970588235294118,
+    "recall": 0.543026706231454,
+    "f1-score": 0.6765249537892791,
+    "support": 337.0
+  },
+  "Customer Service": {
+    "precision": 0.35375494071146246,
+    "recall": 0.349609375,
+    "f1-score": 0.3516699410609037,
+    "support": 512.0
+  },
+  "General Inquiry": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 51.0
+  },
+  "Human Resources": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 71.0
+  },
+  "Product Support": {
+    "precision": 0.43873517786561267,
+    "recall": 0.17236024844720496,
+    "f1-score": 0.24749163879598662,
+    "support": 644.0
+  },
+  "Returns And Exchanges": {
+    "precision": 1.0,
+    "recall": 0.023391812865497075,
+    "f1-score": 0.045714285714285714,
+    "support": 171.0
+  },
+  "Sales And Pre-Sales": {
+    "precision": 1.0,
+    "recall": 0.008928571428571428,
+    "f1-score": 0.017699115044247787,
+    "support": 112.0
+  },
+  "Service Outages And Maintenance": {
+    "precision": 1.0,
+    "recall": 0.04929577464788732,
+    "f1-score": 0.09395973154362416,
+    "support": 142.0
+  },
+  "Technical Support": {
+    "precision": 0.5121951219512195,
+    "recall": 0.8920612813370473,
+    "f1-score": 0.650749301498603,
+    "support": 1436.0
+  },
+  "accuracy": 0.5080552359033371,
+  "macro avg": {
+    "precision": 0.5779715626730785,
+    "recall": 0.22651930777307358,
+    "f1-score": 0.23153432971632557,
+    "support": 3476.0
+  },
+  "weighted avg": {
+    "precision": 0.5542258351096336,
+    "recall": 0.5080552359033371,
+    "f1-score": 0.43873597733258696,
+    "support": 3476.0
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "model_name": "logistic_regression",
+  "model_version": "1.0.0",
+  "model_path": "models\\triage_model.joblib",
+  "dataset_name": "Tobi-Bueck/customer-support-tickets",
+  "dataset_source": "Tobi-Bueck/customer-support-tickets",
+  "dataset_rows": 17377,
+  "train_rows": 13901,
+  "validation_rows": 3476,
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "selection_metric": "f1_weighted",
+  "classes": [
+    "Billing and Payments",
+    "Customer Service",
+    "General Inquiry",
+    "Human Resources",
+    "Product Support",
+    "Returns And Exchanges",
+    "Sales And Pre-Sales",
+    "Service Outages And Maintenance",
+    "Technical Support"
+  ],
+  "rag_eligible_categories": [
+    "Technical Support"
+  ],
+  "metrics": {
+    "train": {
+      "accuracy": 0.964319113732825,
+      "f1_weighted": 0.9642351100275361,
+      "f1_macro": 0.974786453313166,
+      "precision_weighted": 0.9659999017887971,
+      "recall_weighted": 0.964319113732825
+    },
+    "validation": {
+      "accuracy": 0.5756616800920599,
+      "f1_weighted": 0.5781113806194509,
+      "f1_macro": 0.5074067711821787,
+      "precision_weighted": 0.583803938307734,
+      "recall_weighted": 0.5756616800920599
+    }
+  },
+  "experiments": [
+    {
+      "model_name": "logistic_regression",
+      "run_id": "24d50bd4ed0740a586c47251ac4e3636",
+      "train_metrics": {
+        "accuracy": 0.964319113732825,
+        "f1_weighted": 0.9642351100275361,
+        "f1_macro": 0.974786453313166,
+        "precision_weighted": 0.9659999017887971,
+        "recall_weighted": 0.964319113732825
+      },
+      "validation_metrics": {
+        "accuracy": 0.5756616800920599,
+        "f1_weighted": 0.5781113806194509,
+        "f1_macro": 0.5074067711821787,
+        "precision_weighted": 0.583803938307734,
+        "recall_weighted": 0.5756616800920599
+      }
+    },
+    {
+      "model_name": "multinomial_nb",
+      "run_id": "2c3e6d9db0034a4896b2e09b3551e003",
+      "train_metrics": {
+        "accuracy": 0.6398100856053521,
+        "f1_weighted": 0.5933347799346339,
+        "f1_macro": 0.3571837310022711,
+        "precision_weighted": 0.7018189257922139,
+        "recall_weighted": 0.6398100856053521
+      },
+      "validation_metrics": {
+        "accuracy": 0.5080552359033371,
+        "f1_weighted": 0.43873597733258696,
+        "f1_macro": 0.23153432971632557,
+        "precision_weighted": 0.5542258351096336,
+        "recall_weighted": 0.5080552359033371
+      }
+    }
+  ],
+  "best_run_id": "24d50bd4ed0740a586c47251ac4e3636",
+  "created_at": "2026-12-15T02:03:29.763748+00:00",
+  "registry_model": "triage-ticket-classifier"
+}
