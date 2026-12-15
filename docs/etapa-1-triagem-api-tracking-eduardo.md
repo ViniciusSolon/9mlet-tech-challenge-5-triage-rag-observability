@@ -17,18 +17,20 @@ Treinar um modelo clássico que classifique o assunto de um ticket de suporte, r
 
 ## Fluxo de trabalho
 
-1. Obter e preparar o dataset público que será usado para classificar o assunto do ticket.
-2. Treinar o modelo clássico para prever a categoria ou o assunto do chamado.
-3. Calcular Acurácia e F1 para registrar o desempenho do treinamento.
-4. Enviar essas métricas ao MLflow local para que os experimentos possam ser consultados no painel.
-5. Carregar o modelo na aplicação FastAPI e expor a inferência por meio da API.
-6. Aplicar a validação de entrada descrita na [Etapa 3](etapa-3-observabilidade-drift-validacao-vitor.md): o texto do chamado não pode ser vazio nem ter mais de 1000 caracteres.
+1. Tentar carregar o dataset público [Tobi-Bueck/customer-support-tickets](https://huggingface.co/datasets/Tobi-Bueck/customer-support-tickets), limpar textos/classes e remover nulos e duplicados. Sem acesso à fonte, usar um gerador local balanceado com semente fixa.
+2. Separar treino e validação com `train_test_split`, estratificação por categoria, `test_size=0.2` e `random_state=42`.
+3. Comparar pipelines TF-IDF com Regressão Logística e Naive Bayes Multinomial. Selecionar pelo maior `f1_weighted`.
+4. Calcular Acurácia, F1 ponderado e macro, precisão e recall ponderados; salvar relatório e matriz de confusão.
+5. Registrar uma execução por candidato no experimento `triage-ticket-classification` do MLflow, incluindo parâmetros, métricas e artefatos.
+6. Salvar o pipeline selecionado em `models/triage_model.joblib`, os metadados em `models/model_metadata.json` e os dados de referência do treino em `data/reference_tickets.csv`.
+7. Carregar o modelo na aplicação FastAPI e expor a inferência em `/predict`.
+8. Aplicar a validação descrita na [Etapa 3](etapa-3-observabilidade-drift-validacao-vitor.md): o texto do chamado não pode ser vazio nem ultrapassar 1000 caracteres.
 
 ## Entradas e saídas
 
 - **Entrada de treinamento:** dataset público de tickets com os assuntos usados como classes.
-- **Entrada da API:** texto de um chamado de suporte.
-- **Saída do modelo:** assunto ou categoria classificada pelo modelo.
+- **Entrada da API:** `ticket_id`, título e descrição do chamado.
+- **Saída do modelo:** categoria, confiança, elegibilidade para RAG e latência.
 - **Registro de experimento:** métricas de Acurácia e F1 no MLflow local.
 
 ## Entregas da etapa
@@ -43,9 +45,34 @@ O modelo produzido nesta etapa é o modelo clássico cuja degradação será sim
 
 ## Verificação do resultado
 
-- A API recebe um texto de chamado validado e retorna uma classificação.
-- A execução de treinamento calcula Acurácia e F1.
-- As métricas ficam registradas no servidor local do MLflow e podem ser mostradas em seu painel.
+- A API recebe um chamado validado e retorna categoria, confiança, elegibilidade para RAG e latência.
+- A execução de treinamento compara dois modelos, calcula as métricas e persiste o pipeline escolhido.
+- Cada modelo tem uma execução e artefatos registrados no MLflow local.
+- A amostra de referência contém características numéricas e categorias para o monitoramento da Etapa 3, sem persistir o texto original dos tickets.
+
+## Execução local
+
+No PowerShell, na raiz do repositório:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m src.triage.train
+```
+
+O treino usa a fonte pública quando disponível e recorre ao conjunto determinístico offline em caso de falha. Para consultar as execuções:
+
+```powershell
+mlflow ui --backend-store-uri .\mlruns --host 127.0.0.1 --port 5000
+```
+
+Em outro terminal, suba a API e abra o Swagger:
+
+```powershell
+uvicorn src.api.main:app --reload
+```
+
+A documentação interativa fica em `http://127.0.0.1:8000/docs`. O endpoint `POST /predict` recebe `ticket_id`, `titulo` e `descricao`; uma categoria técnica elegível é retornada com `acionar_rag: true` para integração com a Etapa 2. Execute `pytest` para validar treino, tracking e API.
 
 ## Avaliação relacionada
 

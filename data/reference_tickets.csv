@@ -1,0 +1,501 @@
+titulo_caracteres,descricao_caracteres,total_palavras,categoria,acionar_rag
+88,163,35,Technical Support,True
+53,564,82,Technical Support,True
+22,541,69,Product Support,False
+39,596,98,Technical Support,True
+114,190,29,Service Outages And Maintenance,False
+52,426,60,Technical Support,True
+42,748,95,Human Resources,False
+39,543,81,Product Support,False
+24,274,39,Technical Support,True
+73,250,49,Human Resources,False
+62,303,49,Technical Support,True
+13,549,85,Technical Support,True
+71,114,26,Returns And Exchanges,False
+26,388,60,Product Support,False
+61,244,35,Technical Support,True
+59,405,63,Technical Support,True
+36,335,43,Returns And Exchanges,False
+62,652,91,Technical Support,True
+29,76,13,Product Support,False
+69,352,54,Technical Support,True
+25,153,26,Technical Support,True
+47,366,61,Customer Service,False
+43,525,75,Customer Service,False
+24,589,96,Billing and Payments,False
+44,90,20,Sales And Pre-Sales,False
+31,526,78,Product Support,False
+79,395,54,Product Support,False
+38,48,9,Customer Service,False
+44,516,89,Technical Support,True
+50,169,29,Technical Support,True
+43,766,97,Technical Support,True
+27,291,29,Returns And Exchanges,False
+48,100,18,Product Support,False
+66,538,87,Service Outages And Maintenance,False
+57,723,101,Product Support,False
+38,211,34,Product Support,False
+54,195,34,Sales And Pre-Sales,False
+26,286,48,Technical Support,True
+47,212,34,Billing and Payments,False
+44,674,94,Human Resources,False
+51,435,69,Product Support,False
+13,723,93,Technical Support,True
+43,353,53,Technical Support,True
+41,228,23,Technical Support,True
+23,634,86,Technical Support,True
+31,694,98,Customer Service,False
+54,510,87,Customer Service,False
+45,345,44,Technical Support,True
+30,248,42,Technical Support,True
+29,492,73,Human Resources,False
+70,876,117,Technical Support,True
+39,545,85,Technical Support,True
+51,352,47,Sales And Pre-Sales,False
+43,122,24,Technical Support,True
+13,106,15,Technical Support,True
+45,520,57,Product Support,False
+28,70,12,Technical Support,True
+49,541,79,Technical Support,True
+29,301,47,Technical Support,True
+37,267,37,Technical Support,True
+106,258,48,Billing and Payments,False
+24,437,69,Technical Support,True
+56,785,86,Technical Support,True
+84,212,37,Product Support,False
+32,570,88,General Inquiry,False
+38,477,78,Technical Support,True
+28,183,34,Product Support,False
+45,386,59,Product Support,False
+30,262,31,Product Support,False
+39,591,86,Sales And Pre-Sales,False
+59,729,98,Returns And Exchanges,False
+42,271,47,Product Support,False
+27,342,53,Product Support,False
+50,275,48,Billing and Payments,False
+41,711,93,Technical Support,True
+69,554,91,Customer Service,False
+44,119,25,Human Resources,False
+90,741,96,Product Support,False
+72,524,94,Billing and Payments,False
+57,58,13,Returns And Exchanges,False
+63,582,91,Technical Support,True
+38,126,18,Customer Service,False
+45,607,78,Human Resources,False
+37,266,40,Technical Support,True
+69,563,85,Customer Service,False
+42,186,33,Technical Support,True
+47,137,17,Human Resources,False
+19,327,50,Technical Support,True
+58,669,92,Sales And Pre-Sales,False
+25,529,84,Technical Support,True
+49,607,95,Service Outages And Maintenance,False
+61,439,71,Returns And Exchanges,False
+32,611,84,Returns And Exchanges,False
+33,345,55,Product Support,False
+72,77,20,Product Support,False
+43,170,27,Technical Support,True
+45,193,24,Product Support,False
+52,574,94,Customer Service,False
+17,804,88,Customer Service,False
+46,727,92,Sales And Pre-Sales,False
+48,360,59,Product Support,False
+20,377,58,Billing and Payments,False
+39,216,35,Technical Support,True
+32,495,74,Service Outages And Maintenance,False
+36,336,51,Technical Support,True
+7,624,84,Product Support,False
+50,390,68,Customer Service,False
+20,260,38,Technical Support,True
+67,598,93,Technical Support,True
+35,479,73,Technical Support,True
+47,117,20,Technical Support,True
+33,497,69,Product Support,False
+28,328,51,Billing and Payments,False
+50,169,26,Technical Support,True
+49,207,36,Product Support,False
+39,452,75,Product Support,False
+58,67,16,Technical Support,True
+30,75,16,Technical Support,True
+47,327,48,Product Support,False
+22,535,88,Technical Support,True
+42,425,61,Service Outages And Maintenance,False
+88,332,48,Customer Service,False
+40,223,35,Technical Support,True
+47,58,14,Product Support,False
+34,212,42,Returns And Exchanges,False
+47,656,74,Technical Support,True
+56,400,64,Technical Support,True
+57,555,82,Returns And Exchanges,False
+60,27,9,Service Outages And Maintenance,False
+73,566,96,Technical Support,True
+87,731,94,Product Support,False
+23,133,21,Technical Support,True
+15,537,82,Billing and Payments,False
+36,595,71,Product Support,False
+48,289,54,Human Resources,False
+50,589,92,Returns And Exchanges,False
+47,530,83,Product Support,False
+70,841,119,Service Outages And Maintenance,False
+19,539,69,Technical Support,True
+56,584,93,General Inquiry,False
+25,172,29,Technical Support,True
+39,183,32,Human Resources,False
+28,231,24,Technical Support,True
+70,701,91,Product Support,False
+45,503,82,Billing and Payments,False
+31,173,28,Technical Support,True
+37,313,51,Product Support,False
+35,231,32,Product Support,False
+35,474,69,Product Support,False
+37,568,84,Technical Support,True
+27,172,31,Technical Support,True
+66,377,71,Billing and Payments,False
+48,679,94,Technical Support,True
+47,123,24,Technical Support,True
+44,542,76,Customer Service,False
+51,351,51,Billing and Payments,False
+40,497,77,Service Outages And Maintenance,False
+50,588,91,Technical Support,True
+57,309,53,Product Support,False
+60,75,18,Product Support,False
+40,155,29,Service Outages And Maintenance,False
+43,283,42,Technical Support,True
+25,509,76,Technical Support,True
+14,17,5,Technical Support,True
+43,236,36,Product Support,False
+69,245,38,Sales And Pre-Sales,False
+37,625,73,Customer Service,False
+34,265,38,Product Support,False
+51,256,41,Technical Support,True
+40,339,49,Customer Service,False
+20,111,20,Customer Service,False
+43,587,93,Product Support,False
+51,587,96,Technical Support,True
+41,559,102,Billing and Payments,False
+58,591,93,Billing and Payments,False
+48,524,85,Technical Support,True
+26,335,39,Product Support,False
+97,558,89,Technical Support,True
+33,252,32,Customer Service,False
+49,214,32,Product Support,False
+49,407,60,Product Support,False
+37,166,28,Technical Support,True
+75,679,94,Billing and Payments,False
+47,561,93,Technical Support,True
+35,666,83,Technical Support,True
+22,222,33,Technical Support,True
+51,720,97,Customer Service,False
+35,528,77,Technical Support,True
+41,723,90,Technical Support,True
+58,326,43,Technical Support,True
+46,37,12,Product Support,False
+54,190,33,Technical Support,True
+28,303,45,Technical Support,True
+16,536,83,Customer Service,False
+57,668,91,Technical Support,True
+48,434,76,Technical Support,True
+47,309,52,Billing and Payments,False
+31,142,25,Technical Support,True
+36,434,65,Sales And Pre-Sales,False
+35,81,14,Technical Support,True
+20,104,17,Customer Service,False
+29,282,41,Technical Support,True
+40,590,92,Product Support,False
+35,706,100,Product Support,False
+24,56,9,Technical Support,True
+62,353,44,Billing and Payments,False
+64,232,45,Product Support,False
+30,307,42,Service Outages And Maintenance,False
+96,183,35,Sales And Pre-Sales,False
+31,516,78,Technical Support,True
+73,468,85,Technical Support,True
+69,369,55,Billing and Payments,False
+37,253,30,Customer Service,False
+24,128,23,Customer Service,False
+42,578,92,Sales And Pre-Sales,False
+35,207,41,Product Support,False
+36,389,61,Service Outages And Maintenance,False
+57,554,83,Technical Support,True
+46,160,25,Technical Support,True
+63,307,52,Customer Service,False
+43,121,24,Human Resources,False
+44,230,39,Technical Support,True
+12,488,65,Product Support,False
+61,303,52,Technical Support,True
+46,335,57,Technical Support,True
+29,476,73,Sales And Pre-Sales,False
+46,515,86,Technical Support,True
+74,66,12,Returns And Exchanges,False
+43,590,83,Technical Support,True
+46,355,50,Technical Support,True
+37,326,58,Billing and Payments,False
+42,78,12,Human Resources,False
+45,295,51,Human Resources,False
+57,412,71,Billing and Payments,False
+36,729,124,Technical Support,True
+54,572,91,Service Outages And Maintenance,False
+28,265,43,Technical Support,True
+17,597,75,Returns And Exchanges,False
+52,302,53,Product Support,False
+50,80,18,Billing and Payments,False
+26,430,73,Billing and Payments,False
+52,625,82,Billing and Payments,False
+45,565,87,Sales And Pre-Sales,False
+39,637,86,Customer Service,False
+46,218,35,Customer Service,False
+32,426,61,Technical Support,True
+35,590,91,Product Support,False
+67,109,21,Technical Support,True
+48,579,98,Billing and Payments,False
+30,474,84,Product Support,False
+34,126,22,Human Resources,False
+39,387,64,Product Support,False
+37,191,33,General Inquiry,False
+34,101,16,Product Support,False
+70,220,39,Technical Support,True
+56,213,35,Product Support,False
+54,690,92,Returns And Exchanges,False
+43,318,55,Billing and Payments,False
+46,735,86,Technical Support,True
+44,404,61,Service Outages And Maintenance,False
+20,262,42,Product Support,False
+68,666,102,General Inquiry,False
+36,616,86,Customer Service,False
+28,545,75,Sales And Pre-Sales,False
+43,357,58,Product Support,False
+36,489,85,Technical Support,True
+56,404,63,Technical Support,True
+70,230,42,Sales And Pre-Sales,False
+32,387,60,Technical Support,True
+89,762,97,Product Support,False
+64,42,9,Technical Support,True
+42,202,29,Technical Support,True
+42,467,79,Sales And Pre-Sales,False
+61,318,55,Technical Support,True
+93,646,93,Product Support,False
+34,581,94,Product Support,False
+20,554,81,Product Support,False
+33,129,17,Technical Support,True
+62,473,67,Technical Support,True
+51,591,88,Technical Support,True
+64,525,89,Service Outages And Maintenance,False
+32,102,15,Product Support,False
+49,346,56,Product Support,False
+43,289,45,Product Support,False
+31,255,40,Returns And Exchanges,False
+31,469,75,Product Support,False
+30,508,70,Returns And Exchanges,False
+38,613,95,Customer Service,False
+25,575,89,Technical Support,True
+53,628,93,Customer Service,False
+43,475,67,Product Support,False
+31,200,29,Technical Support,True
+37,121,23,Returns And Exchanges,False
+37,203,37,Technical Support,True
+32,486,73,Customer Service,False
+22,660,85,Billing and Payments,False
+81,583,102,Returns And Exchanges,False
+75,548,94,Customer Service,False
+62,610,92,Technical Support,True
+50,598,81,Service Outages And Maintenance,False
+57,118,19,Technical Support,True
+41,829,96,Product Support,False
+21,173,28,Technical Support,True
+52,399,61,Technical Support,True
+25,551,81,Technical Support,True
+31,675,107,Billing and Payments,False
+42,318,41,Customer Service,False
+13,406,45,Customer Service,False
+111,880,125,Technical Support,True
+48,213,39,Technical Support,True
+38,373,56,Technical Support,True
+22,589,76,Technical Support,True
+112,132,30,Technical Support,True
+51,710,91,Technical Support,True
+41,188,32,Customer Service,False
+44,361,57,Technical Support,True
+24,142,23,Technical Support,True
+46,227,37,Service Outages And Maintenance,False
+49,90,17,Customer Service,False
+39,253,45,Technical Support,True
+59,588,87,Product Support,False
+80,560,92,Technical Support,True
+74,449,72,Technical Support,True
+46,33,11,Technical Support,True
+45,187,32,Customer Service,False
+23,195,31,Sales And Pre-Sales,False
+49,237,36,Technical Support,True
+67,561,93,Product Support,False
+36,379,59,Technical Support,True
+67,620,84,Technical Support,True
+34,540,87,Billing and Payments,False
+55,69,10,Technical Support,True
+18,89,15,Technical Support,True
+48,660,111,Technical Support,True
+44,510,86,Product Support,False
+39,55,11,Human Resources,False
+47,241,43,Product Support,False
+76,122,28,Technical Support,True
+34,676,79,Billing and Payments,False
+32,277,43,Technical Support,True
+23,622,93,Customer Service,False
+49,484,84,Service Outages And Maintenance,False
+33,148,26,Product Support,False
+48,501,85,Product Support,False
+23,355,50,Technical Support,True
+44,453,72,Customer Service,False
+27,490,80,Customer Service,False
+77,559,95,Customer Service,False
+43,685,81,Returns And Exchanges,False
+50,549,85,Product Support,False
+49,99,15,Technical Support,True
+28,268,43,Customer Service,False
+22,397,67,Technical Support,True
+40,74,17,Technical Support,True
+55,441,72,Product Support,False
+39,614,101,Billing and Payments,False
+53,258,43,Technical Support,True
+28,511,82,Product Support,False
+13,51,11,Technical Support,True
+81,652,87,Technical Support,True
+59,208,40,Technical Support,True
+27,609,84,Customer Service,False
+45,604,97,Technical Support,True
+53,502,74,Technical Support,True
+29,545,85,Technical Support,True
+46,706,92,Technical Support,True
+42,576,95,Customer Service,False
+52,447,72,Customer Service,False
+62,761,100,Customer Service,False
+632,627,154,Technical Support,True
+45,375,65,Customer Service,False
+43,437,71,Sales And Pre-Sales,False
+36,26,8,Billing and Payments,False
+39,109,16,Customer Service,False
+46,337,54,Human Resources,False
+56,643,87,Technical Support,True
+54,442,68,Technical Support,True
+55,517,84,Customer Service,False
+42,491,70,Technical Support,True
+50,626,84,Customer Service,False
+73,280,48,Customer Service,False
+47,620,92,Product Support,False
+44,387,70,Technical Support,True
+29,542,89,Billing and Payments,False
+34,278,46,Technical Support,True
+78,261,49,Product Support,False
+33,704,88,Customer Service,False
+52,498,80,Technical Support,True
+61,206,38,Technical Support,True
+63,268,49,Customer Service,False
+38,312,52,Technical Support,True
+19,760,99,Product Support,False
+32,180,32,Billing and Payments,False
+36,626,96,Technical Support,True
+43,430,52,Sales And Pre-Sales,False
+58,530,91,Sales And Pre-Sales,False
+75,163,37,Returns And Exchanges,False
+32,286,48,Billing and Payments,False
+33,80,16,Technical Support,True
+38,561,89,Billing and Payments,False
+42,126,22,Billing and Payments,False
+77,284,43,Service Outages And Maintenance,False
+31,616,91,Customer Service,False
+40,384,68,Product Support,False
+41,538,83,Technical Support,True
+50,710,95,Billing and Payments,False
+37,522,83,Technical Support,True
+46,90,18,Customer Service,False
+33,460,74,Service Outages And Maintenance,False
+30,587,95,Service Outages And Maintenance,False
+51,544,89,Customer Service,False
+47,756,92,Returns And Exchanges,False
+32,467,64,Product Support,False
+54,670,97,Customer Service,False
+22,617,96,Technical Support,True
+40,547,84,Technical Support,True
+25,59,9,Service Outages And Maintenance,False
+56,628,91,Service Outages And Maintenance,False
+24,637,85,Technical Support,True
+48,180,33,Technical Support,True
+82,100,19,Billing and Payments,False
+37,237,37,Product Support,False
+41,458,71,Product Support,False
+25,337,51,Billing and Payments,False
+26,93,13,Technical Support,True
+38,105,18,Billing and Payments,False
+57,437,59,Billing and Payments,False
+70,350,62,Service Outages And Maintenance,False
+24,347,48,Service Outages And Maintenance,False
+49,497,78,Customer Service,False
+43,218,36,Product Support,False
+36,203,36,Service Outages And Maintenance,False
+80,517,78,Technical Support,True
+34,676,89,Technical Support,True
+46,331,40,Technical Support,True
+69,510,89,Technical Support,True
+33,394,58,Product Support,False
+43,615,97,Technical Support,True
+68,482,79,Technical Support,True
+21,446,72,General Inquiry,False
+33,324,57,Billing and Payments,False
+19,181,34,Technical Support,True
+41,555,82,Technical Support,True
+31,506,81,Technical Support,True
+46,572,91,Technical Support,True
+52,272,42,Technical Support,True
+45,265,31,Customer Service,False
+37,306,49,Customer Service,False
+35,506,81,Technical Support,True
+40,575,93,Technical Support,True
+26,535,80,Returns And Exchanges,False
+56,580,88,Returns And Exchanges,False
+13,453,68,Technical Support,True
+77,653,92,Product Support,False
+36,463,74,Sales And Pre-Sales,False
+40,56,12,General Inquiry,False
+39,80,9,Technical Support,True
+35,302,53,Billing and Payments,False
+36,222,38,Sales And Pre-Sales,False
+45,400,58,Technical Support,True
+31,225,37,Technical Support,True
+70,679,99,Customer Service,False
+56,422,62,Billing and Payments,False
+31,299,46,Product Support,False
+60,299,50,Technical Support,True
+37,196,32,Product Support,False
+23,526,78,Human Resources,False
+20,682,88,Product Support,False
+98,391,53,Billing and Payments,False
+46,709,89,Technical Support,True
+51,933,153,Technical Support,True
+42,364,58,Technical Support,True
+38,404,62,Customer Service,False
+28,474,75,Technical Support,True
+25,582,92,Returns And Exchanges,False
+41,509,83,Technical Support,True
+39,601,86,Human Resources,False
+27,108,17,Product Support,False
+43,143,29,Customer Service,False
+87,238,32,Technical Support,True
+71,607,103,Customer Service,False
+44,187,31,Technical Support,True
+62,210,37,Billing and Payments,False
+68,570,96,Customer Service,False
+36,519,84,Technical Support,True
+39,775,93,Technical Support,True
+63,530,77,Customer Service,False
+36,297,52,Product Support,False
+40,18,9,Technical Support,True
+25,606,72,Technical Support,True
+30,487,80,Product Support,False
+74,571,87,Customer Service,False
+53,504,83,Technical Support,True
+33,177,35,Technical Support,True
+29,96,17,Technical Support,True
+23,521,85,Technical Support,True
+40,69,13,Technical Support,True
+57,728,90,Returns And Exchanges,False
+36,394,64,Technical Support,True
+42,547,88,Product Support,False
